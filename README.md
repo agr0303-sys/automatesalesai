@@ -30,7 +30,21 @@ The platform follows a modular and API-driven architecture:
 Designed for scalability, maintainability, and real-time performance.
 
 ---
+## 🏗️ System Design & Diagrams  
 
+### 🔹 Database Schema  
+![Database](./images/database.png)
+
+### 🔹 Use Case Diagram (Chatbot Interaction)  
+![Use Case](./images/usecase.png)
+
+### 🔹 Sequence Diagram (Login/Registration)  
+![Sequence](./images/sequence.png)
+
+### 🔹 Activity Diagram (Authentication Flow)  
+![Activity](./images/activity.png)
+
+---
 ## 🛠️ Tech Stack  
 - **Frontend:** Next.js, React, TypeScript  
 - **Styling:** Tailwind CSS  
